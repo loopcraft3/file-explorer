@@ -1,16 +1,107 @@
-# React + Vite
+````md id="xaq7wv"
+# File Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive File Explorer built using React and Vite.  
+This project simulates a real file management system with folders, files, rename, delete, and creation functionality.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://file-explorer-one-nu.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Create new files and folders
+- Rename files and folders
+- Delete files and folders
+- Expand and collapse folders
+- Interactive UI
+- Custom file icons based on extensions
+- Responsive and clean design
+- Built with React Hooks
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS-in-JS Styling
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/file-explorer.git
+````
+
+Move into the project directory:
+
+```bash
+cd file-explorer
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## Deployment
+
+Deployed using Vercel.
+
+Live Project:
+[https://file-explorer-one-nu.vercel.app/](https://file-explorer-one-nu.vercel.app/)
+
+---
+
+## Project Structure
+
+```bash
+src/
+ ├── App.jsx
+ ├── main.jsx
+ └── assets/
+```
+
+---
+
+## Future Improvements
+
+* Drag and drop support
+* Search functionality
+* Local storage persistence
+* Dark/Light theme toggle
+* Context menu support
+* Real backend integration
+
+---
+
+## Author
+
+Shrushti
+
+```
+```
